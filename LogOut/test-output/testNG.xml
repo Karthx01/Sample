@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="ExtentReportSuite" parallel="false">
+  <test name="ExtentReportTestExecution">
+    <classes>
+      <class name="extentReportTests.ExtentTC1"/>
+      <class name="extentReportTests.ExtentTC2"/>
+      <class name="extentReportTests.ExtentTC3Login"/>
+    </classes>
+  </test>
+</suite>
